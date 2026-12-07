@@ -27,12 +27,17 @@
 <p>Buffered audio exists only in memory and is erased when buffering stops. Saved recordings stay until you delete them in the app or with a file manager. Uninstalling RetroRecord deletes recordings kept in the app's private storage and the app's settings; recordings in the shared Recordings folder or a folder you picked stay on your device.</p>
 
 <h2>Data we collect</h2>
-<p>None. RetroRecord has no accounts, no analytics, no advertising, and no internet permission is used to transmit your data. A small amount of app state (your settings, a list of your recordings) is stored on your device so the app works. If you use Android backup, only your app settings may be included; recordings and the recordings list are excluded.</p>
+<p>None. RetroRecord has no accounts, no analytics and no advertising, and it never sends your audio, recordings or settings anywhere. A small amount of app state (your settings, a list of your recordings) is stored on your device so the app works. If you use Android backup, only your app settings may be included; recordings and the recordings list are excluded.</p>
+
+<h2>Purchases</h2>
+<p>RetroRecord is free to download. RetroRecord Pro is an optional one-time purchase made through Google Play. Google handles the payment under its own privacy policy; RetroRecord never sees your payment details. To find out whether you own Pro, the app asks the Google Play Store app on your phone and remembers the answer on this device. RetroRecord does not send this, or anything else, to us or to any other server.</p>
+<p>The Google Play Billing library built into the app (Google's code, which every app selling through Google Play uses) may send Google technical diagnostic information about these purchase requests, such as error codes and the library version. This is handled by Google under its own privacy policy and never includes your audio or recordings. Because of this library, the app's permission list includes internet access; RetroRecord's own code does not use it.</p>
 
 <h2>Permissions</h2>
 <ul>
   <li><strong>Microphone</strong> — to keep the rolling buffer while buffering is on.</li>
   <li><strong>Notifications</strong> — to show the buffering notification with Save and Stop buttons.</li>
+  <li><strong>Google Play billing</strong> — to ask Google Play whether you own RetroRecord Pro, and to show Google Play's purchase screen when you choose to buy it.</li>
   <li><strong>Foreground service (microphone)</strong> — so Android lets buffering continue while the app is in the background, always with a visible notification.</li>
 </ul>
 
